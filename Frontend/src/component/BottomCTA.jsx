@@ -28,7 +28,7 @@ const BottomCTA = () => {
                             </span>
                         </h2>
                         <p className="mx-auto mt-8 max-w-2xl text-lg md:text-xl font-medium text-neutral-400">
-                            Join thousands of modern agencies saving over 30 hours a month with leadFind. Get your next 60 leads instantly.
+                            Join thousands of modern agencies saving over 30 hours a month with Tonleads. Get your next 60 leads instantly.
                         </p>
                         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
                             <motion.a

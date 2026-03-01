@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 
 const testimonials = [
     {
-        quote: "We previously hand-scraped leads from Google Maps. It took 5 hours a week. With leadFind it takes 5 minutes. The 30+ hour saving per month is insane.",
+        quote: "We previously hand-scraped leads from Google Maps. It took 5 hours a week. With Tonleads it takes 5 minutes. The 30+ hour saving per month is insane.",
         name: "Alex M.",
         role: "Founder, Zenith Media",
         avatar: "bg-fuchsia-100 text-fuchsia-600",

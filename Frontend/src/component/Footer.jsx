@@ -15,7 +15,7 @@ const Footer = () => {
                                     <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                                 </svg>
                             </div>
-                            <span className="text-lg font-black tracking-tighter text-black">leadFind</span>
+                            <span className="text-lg font-black tracking-tighter text-black">Tonleads</span>
                         </a>
                         <p className="mt-4 max-w-sm text-sm leading-relaxed text-neutral-500">
                             The fastest way to scan directories, build prospect lists, and supercharge your outbound.
@@ -66,7 +66,7 @@ const Footer = () => {
 
                 <div className="mt-16 flex flex-col items-center justify-between border-t border-neutral-100 pt-8 sm:flex-row">
                     <p className="text-xs font-medium text-neutral-500">
-                        &copy; {new Date().getFullYear()} leadFind. All rights reserved.
+                        &copy; {new Date().getFullYear()} Tonleads. All rights reserved.
                     </p>
                     <div className="mt-4 flex gap-6 sm:mt-0">
                         {/* Social icons */}

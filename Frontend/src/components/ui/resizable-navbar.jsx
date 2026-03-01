@@ -202,7 +202,7 @@ export const NavbarLogo = () => {
         </svg>
       </div>
       <span className="text-lg font-black tracking-tighter text-black">
-        leadFind
+        Tonleads
       </span>
     </a>
   );

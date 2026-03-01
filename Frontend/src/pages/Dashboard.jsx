@@ -72,7 +72,7 @@ export default function Dashboard() {
                             <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                         </svg>
                     </div>
-                    <span className="text-xl font-black tracking-tighter text-black">leadFind</span>
+                    <span className="text-xl font-black tracking-tighter text-black">Tonleads</span>
                     <span className="ml-2 rounded-full bg-violet-100 px-2 py-0.5 text-xs font-bold text-violet-700 uppercase tracking-widest hidden sm:block">Dashboard</span>
                 </div>
                 <div className="flex items-center gap-4">

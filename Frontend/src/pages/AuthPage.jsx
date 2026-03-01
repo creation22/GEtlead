@@ -40,7 +40,7 @@ export default function AuthPage({ mode = "login" }) {
                             </svg>
                         </div>
                         <span className="text-xl font-black tracking-tighter text-black">
-                            leadFind
+                            Tonleads
                         </span>
                     </Link>
                 </div>
@@ -185,7 +185,7 @@ export default function AuthPage({ mode = "login" }) {
 
                 <div className="absolute inset-0 flex flex-col justify-center px-24 z-10 text-white">
                     <h2 className="text-4xl font-black mb-6 leading-tight">
-                        "We previously hand-scraped leads from Maps. With leadFind it takes 5 minutes. The 30+ hour saving per month is insane."
+                        "We previously hand-scraped leads from Maps. With Tonleads it takes 5 minutes. The 30+ hour saving per month is insane."
                     </h2>
                     <div className="flex items-center gap-4">
                         <div className="h-14 w-14 rounded-xl bg-violet-500/30 flex items-center justify-center font-black text-xl border border-violet-400 backdrop-blur-sm">
