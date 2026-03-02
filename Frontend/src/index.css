@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -9,6 +9,26 @@
   color: #030712;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  /* Tonleads design tokens */
+  --tl-color-bg: #fafafa;
+  --tl-color-surface: #ffffff;
+  --tl-color-surface-muted: #f3f4f6;
+  --tl-color-border-subtle: #e5e7eb;
+  --tl-color-border-strong: #d1d5db;
+  --tl-color-text-primary: #0f172a;   /* neutral-900 */
+  --tl-color-text-secondary: #6b7280; /* neutral-500/600 */
+  --tl-color-text-subtle: #9ca3af;    /* neutral-400 */
+  --tl-color-primary: #4f46e5;        /* indigo-600 */
+  --tl-color-primary-soft: #eef2ff;   /* indigo-50 */
+  --tl-color-accent-blue: #2563eb;    /* blue-600 */
+  --tl-color-accent-emerald: #059669; /* emerald-600 */
+  --tl-color-danger: #dc2626;
+  --tl-radius-pill: 999px;
+  --tl-radius-card: 1.5rem;
+  --tl-radius-button: 0.875rem;
+  --tl-shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.08);
+  --tl-shadow-strong: 0 20px 60px rgba(15, 23, 42, 0.16);
 }
 
 body {
@@ -42,4 +62,123 @@ html {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   color: transparent;
+}
+
+/* ─── Tonleads typography scale ─────────────────────────────────────────────── */
+
+.tl-typ-hero {
+  @apply text-5xl sm:text-6xl lg:text-[5.5rem] font-black leading-[1.05] tracking-tight text-neutral-900;
+}
+
+.tl-typ-heading-xl {
+  @apply text-4xl sm:text-5xl font-extrabold leading-[1.1] tracking-tight text-neutral-900;
+}
+
+.tl-typ-heading-lg {
+  @apply text-3xl sm:text-4xl font-extrabold leading-[1.1] tracking-tight text-neutral-900;
+}
+
+.tl-typ-heading-md {
+  @apply text-2xl font-extrabold leading-snug tracking-tight text-neutral-900;
+}
+
+.tl-typ-heading-sm {
+  @apply text-lg font-extrabold leading-snug tracking-tight text-neutral-900;
+}
+
+.tl-typ-body-lg {
+  @apply text-lg sm:text-xl font-medium leading-8 text-neutral-500;
+}
+
+.tl-typ-body {
+  @apply text-sm sm:text-[15px] font-medium leading-relaxed text-neutral-500;
+}
+
+.tl-typ-body-sm {
+  @apply text-xs text-neutral-400 font-medium tracking-wide;
+}
+
+.tl-typ-eyebrow {
+  @apply text-[11px] font-black tracking-widest uppercase;
+}
+
+.tl-typ-label {
+  @apply text-[13px] font-semibold tracking-wide;
+}
+
+/* Script accent used on “Instantly” etc. */
+.tl-typ-script-accent {
+  font-family: 'Caveat', cursive;
+}
+
+/* ─── Tonleads color & state helpers ───────────────────────────────────────── */
+
+.tl-text-primary {
+  color: var(--tl-color-text-primary);
+}
+
+.tl-text-secondary {
+  color: var(--tl-color-text-secondary);
+}
+
+.tl-text-subtle {
+  color: var(--tl-color-text-subtle);
+}
+
+.tl-text-brand {
+  color: var(--tl-color-primary);
+}
+
+.tl-bg-app {
+  background-color: var(--tl-color-bg);
+}
+
+.tl-bg-surface {
+  background-color: var(--tl-color-surface);
+}
+
+.tl-bg-surface-muted {
+  background-color: var(--tl-color-surface-muted);
+}
+
+.tl-border-subtle {
+  border-color: var(--tl-color-border-subtle);
+}
+
+.tl-border-strong {
+  border-color: var(--tl-color-border-strong);
+}
+
+.tl-pill {
+  border-radius: var(--tl-radius-pill);
+}
+
+.tl-card {
+  border-radius: var(--tl-radius-card);
+  box-shadow: var(--tl-shadow-soft);
+}
+
+.tl-card-strong {
+  border-radius: var(--tl-radius-card);
+  box-shadow: var(--tl-shadow-strong);
+}
+
+/* ─── Buttons: primary / secondary / subtle ─────────────────────────────────── */
+
+.tl-btn {
+  @apply inline-flex items-center justify-center font-bold transition-all duration-200;
+  border-radius: var(--tl-radius-button);
+}
+
+.tl-btn-primary {
+  @apply tl-btn px-6 py-3 text-sm text-white bg-black hover:bg-neutral-800;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.tl-btn-secondary {
+  @apply tl-btn px-6 py-3 text-sm text-neutral-900 bg-white border border-neutral-200 hover:bg-neutral-50;
+}
+
+.tl-btn-ghost {
+  @apply tl-btn px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-100;
 }

@@ -6,7 +6,7 @@ const Home = () => {
     const yImage = useTransform(scrollY, [0, 500], [0, -50]);
 
     return (
-        <section id="home" className="relative overflow-hidden bg-white pt-32 pb-24 sm:pt-40 lg:pb-32">
+        <section id="home" className="relative overflow-hidden pt-32 pb-24 sm:pt-40 lg:pb-32">
             {/* Playful animated background glows */}
             <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
                 <motion.div
@@ -32,11 +32,11 @@ const Home = () => {
                 >
                     <a
                         href="#pricing"
-                        className="group inline-flex items-center gap-2 rounded-full border border-violet-200 bg-violet-50/50 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-violet-700 transition-all hover:bg-violet-100 hover:shadow-md"
+                        className="group inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-slate-700 transition-all hover:bg-slate-100 shadow-sm hover:shadow"
                     >
                         <span className="relative flex h-2 w-2">
-                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-75"></span>
-                            <span className="relative inline-flex h-2 w-2 rounded-full bg-violet-600"></span>
+                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-slate-400 opacity-75"></span>
+                            <span className="relative inline-flex h-2 w-2 rounded-full bg-slate-600"></span>
                         </span>
                         Lead Generation 2.0
                         <svg className="h-3 w-3 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
@@ -52,20 +52,21 @@ const Home = () => {
                     transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
                     className="mx-auto mt-8 max-w-4xl text-center"
                 >
-                    <h1 className="text-5xl font-extrabold tracking-tight text-neutral-900 sm:text-6xl lg:text-[5.5rem] leading-[1.05]">
-                        Find local businesses. <br className="hidden sm:block" />
-                        <motion.span
+                    <h1 className="font-semibold text-5xl font-black tracking-tight text-neutral-900 sm:text-6xl lg:text-[5.5rem] leading-[1.05]">
+                        Find local Businesses <span style={{ fontFamily: 'Caveat, cursive' }} className="font-bold text-blue-600 px-1 text-[1.1em] inline-block -rotate-2">Instantly</span>
+                        {/* <motion.span
                             key="gradient-text"
                             initial={{ backgroundPosition: "0% 50%" }}
                             animate={{ backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] }}
                             transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
-                            className="bg-[length:200%_auto] text-gradient-primary"
+                            className="bg-[length:200%_auto] text-gradient-primary ml-3"
                         >
-                            Instantly.
-                        </motion.span>
+                            Instantly
+                        </motion.span> */}
+
                     </h1>
                     <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-neutral-500 sm:text-xl">
-                        Pull up to 60 highly relevant leads per search with verified emails, phones, and global ratings. The most powerful prospect engine ever built for modern agencies.
+                        Discover up to 100  businesses you can contact, complete with verified emails and phone numbers and global ratings
                     </p>
 
                     <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -149,19 +150,31 @@ const Home = () => {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 1, delay: 0.5 }}
-                    className="mx-auto mt-28 max-w-4xl text-center"
+                    className="mx-auto mt-28 max-w-5xl text-center relative"
                 >
-                    <p className="text-sm font-bold uppercase tracking-widest text-neutral-400">
+                    <p className="text-sm font-bold uppercase tracking-widest text-neutral-600">
                         Trusted by fast-growing sales teams
                     </p>
-                    <div className="mt-10 flex flex-wrap items-center justify-center gap-x-14 gap-y-10 text-neutral-400 grayscale transition-all duration-500 hover:grayscale-0">
-                        {[
-                            "Acme Corp", "Lumina", "GlobalTech", "Quantum", "Nexus Agency"
-                        ].map((company, i) => (
-                            <span key={i} className="text-2xl font-black tracking-tighter opacity-70 transition-opacity hover:opacity-100 hover:text-violet-600">
-                                {company}
-                            </span>
-                        ))}
+
+                    <div className="mt-10 relative flex w-full overflow-hidden mask-image-linear-gradient">
+                        {/* Gradient fades for the edges to blend with the background */}
+                        <div className="absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-[#fafafa] to-transparent pointer-events-none" />
+                        <div className="absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[#fafafa] to-transparent pointer-events-none" />
+
+                        <motion.div
+                            animate={{ x: ["0%", "-50%"] }}
+                            transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+                            className="flex flex-none items-center gap-x-16 pr-16 text-neutral-600 grayscale hover:grayscale-0 transition-all duration-500"
+                        >
+                            {[
+                                "Acme Corp", "Lumina", "GlobalTech", "Quantum", "Nexus Agency",
+                                "Acme Corp", "Lumina", "GlobalTech", "Quantum", "Nexus Agency"
+                            ].map((company, i) => (
+                                <span key={i} className="text-3xl font-black tracking-tighter opacity-90 transition-opacity hover:opacity-100 hover:text-slate-800">
+                                    {company}
+                                </span>
+                            ))}
+                        </motion.div>
                     </div>
                 </motion.div>
 
